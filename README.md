@@ -15,6 +15,7 @@ Software developer in training at [42 School](https://42.fr), focused on **C**, 
 
 ### 42 curriculum
 
+- [**ft_transcendance**](https://github.com/polodu13160/transcendance42Lyon): Final project of 42 school, implementation of a web app full stack.
 - [**miniRT**](https://github.com/LDProg/miniRT): A 3D renderer with ray tracing method.
 - [**Inception**](https://github.com/tiegd/Inception): A small infrastructure with Docker (nginx, MariaDB, WordPress).
 - [**ft_irc**](https://github.com/tiegd/ft_irc): Implementation of an IRC server in C++ using network sockets and client-server architecture.
